@@ -6,7 +6,7 @@ install [HomeBrew] (http://brew.sh/)
 $ brew install ruby
 ```
 
-install [TextWrangler] (http://www.barebones.com/products/textwrangler/) to create/edit .rb files
+install [Sublime Text 3] (http://www.sublimetext.com/3) to create/edit .rb files
 
 NOTE:
 ```
